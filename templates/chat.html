@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DaiP智能聊天室</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body class="chat-body">
+  <div class="chat-container">
+    <aside class="sidebar">
+      <div class="brand">DaiP</div>
+      <div class="users-title">在线用户</div>
+      <ul id="userList" class="user-list"></ul>
+      <button id="exitBtn" class="secondary-btn">退出</button>
+    </aside>
+    <main class="main">
+      <div id="messages" class="messages"></div>
+      <div class="composer">
+        <div class="emoji-bar" id="emojiBar"></div>
+        <input id="input" type="text" class="input" placeholder="输入消息，支持@电影 url 与 @川小农">
+        <button id="sendBtn" class="primary-btn">发送</button>
+      </div>
+    </main>
+  </div>
+  <script src="/static/js/chat.js"></script>
+</body>
+</html>
+

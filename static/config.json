@@ -1,0 +1,6 @@
+{
+  "servers": [
+    { "name": "本地服务器", "ws": "ws://localhost:8888" }
+  ]
+}
+
